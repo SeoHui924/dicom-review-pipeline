@@ -1,11 +1,13 @@
 *
 !/.gitignore
-!/README.md
-!/example-output.txt
 !/.github/
 !/.github/workflows/
 !/.github/workflows/tests.yml
+!/README.md
 !/demo.py
+!/example-output.txt
 !/requirements.txt
+!/resume.py
 !/review.py
+!/test_resume.py
 !/test_review.py
