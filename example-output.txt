@@ -1,0 +1,10 @@
+{'standard_review': 1, 'manual_review': 1, 'exclude': 2, 'hold': 3}
+case,alias,status,reasons
+1,DEMO-001,standard_review,
+2,DEMO-002,manual_review,unknown_annotation
+3,DEMO-001,exclude,burned_in
+4,DEMO-002,exclude,report
+5,,hold,unmapped
+6,,hold,invalid_id|burned_in
+7,,hold,read_error
+
